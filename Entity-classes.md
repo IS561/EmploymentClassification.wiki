@@ -64,11 +64,11 @@ Amount paid to the employee based on the position associated.
 
 ## Paid Co-op students and interns(saxue)
 ### Class description:
-###Attribute 
+### Attribute 
 - 
 - 
 ## Health insurance coverage(saxue)
 ### Class description:
-###Attribute 
+### Attribute 
 - 
 -                     
