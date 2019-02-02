@@ -1,4 +1,4 @@
-# Entity classed in type of Employment System
+# Entity classed in Classifying Employment System
 ##  Employment (Pajeethaa)
 ### Class description
  What is the type of the employment?  A relationship between two parties. Usually based on a contract where work is paid for, where one party is the employer and the other is the employee. 
