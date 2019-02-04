@@ -26,7 +26,7 @@
 - Domain: Employee
 - Codomain: Salary
 - Arity: 2
-- Cardinality:  1-to-1 
+- Cardinality:  many-to-1 
 - Remarks: For example, Sam earns 50$ per hour as a regular employee.
 
 ## 5.EQUAL OR GREATER AMOUNT
