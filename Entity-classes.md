@@ -1,24 +1,36 @@
-# Entity classed in Classifying Employment System
-##  Employment (Pajeethaa)
+# Entity classes in Classifying Employment System
+##  1. Employment Position
 ### Class description
- What is the type of the employment?  A relationship between two parties. Usually based on a contract where work is paid for, where one party is the employer and the other is the employee. 
+* A relationship between two parties. Usually based on a contract where work is paid for, where one party is the employer 
+  and the other is the employee. 
+* Employment position refers to the type of employment. 
+* In this case, we have 7 different employment types.
+
 ### Attribute
- - Employment Type ID, Employment Type Name , Employee Name, Employee ID
- - 
+*  Employment Position ID
+*  Employment Position Name 
 
-## Period/Hours of Work  (Pajeethaa)
-### Class description
-  How many hours an employee is required to work ?  For a period of how many days ? 
-### Attribute 
-- Employee ID, Employee Name, Employment Type Name.
-- 
 
-## EmployeeBenefits (Pajeethaa)
+##  2. Salary
 ### Class description
-Perks for the employee based on the type of employment.
-### Attribute 
- - Employee Type Name, Benefits ID, Benefits Name
- - 
+* A salary is a form of payment from an employer to an employee, which may be varied among different types of employment.
+
+### Attribute
+*  Salary Amount (Number)
+*  Employment Position Name
+*  Unit (per hour, per week, per month, per year)
+
+##  3. Employer 
+### Class description
+* Harvard University is the employer of these employees.
+* The employer employs an employee under a contract of employment and will pay an employee in salary or wages as 
+  compensation for their work.
+* The employer is responsible to practice safe employment practices, occupational safety, regulate wages, hours and 
+  benefits.
+### Attribute
+*  Employer ID
+*  Employer Name
+
 
 ## Position
 ### Class description:
