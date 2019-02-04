@@ -1,15 +1,25 @@
-Welcome to the EmploymentClassification wiki!
+Welcome to the Employment Classification wiki!
 ## Entity Classes
 - Employment Position
 - Salary 
 - Employer
 - Employee
-- Payment
+- Department
+- Contract
+- Policy
 
 ## Relationships
-- Employs
-- Works
-- Gives
+- Holds
+- Determined by
 - Pays
 - Earns
-- Gets
+- Equal or Greater Amount
+- Hires
+- Works For
+- Has
+- Issued By
+- Hires For
+- Seeks
+- Is Agreed On 
+- Includes
+- Regulate
