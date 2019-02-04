@@ -31,56 +31,70 @@
 *  Employer ID
 *  Employer Name
 
-
-## Position
-### Class description:
-### Attribute
-  - 
-  - 
-## Salary (Pajeethaa)
+##  4. Department  
 ### Class description
-Amount paid to the employee based on the position associated.
-### Attribute 
-- Salary Amount, Employment Type Name
-- 
-
-## Employer(saxue)
-### Class description:
-### Attribute 
-- 
-- 
-
-## Employee(saxue)
-### Class description:
-### Attribute 
-- 
-- 
-
-## RegularEmploymentPosition (Joy)
-### Class description:
-### Attribute 
-- 
--
-
-
-## TemporaryEmploymentPositionv(Joy)
-### Class description:
+* The Department that an employee works for
+* There are a variety of Departments that are under Harvard University.
 ### Attribute
-- 
-- 
-## Payment
-### Class description:
-### Attribute 
--
-- 
+*  Department ID
+*  Department Name
 
-## Paid Co-op students and interns(saxue)
-### Class description:
-### Attribute 
-- 
-- 
-## Health insurance coverage(saxue)
-### Class description:
-### Attribute 
-- 
--                     
+##  5. Employee   
+### Class description
+* An individual who works regularly or temporarily under a contract of Harvard University. 
+* An individual who provides labor to the University. 
+* An individual get paid and benefits by Harvard University based on different positions. 
+### Attribute
+*  Working hours per week
+*  Position duration
+*  Title
+
+##  3. Employer 
+### Class description
+* Harvard University is the employer of these employees.
+* The employer employs an employee under a contract of employment and will pay an employee in salary or wages as 
+  compensation for their work.
+* The employer is responsible to practice safe employment practices, occupational safety, regulate wages, hours and 
+  benefits.
+### Attribute
+*  Employer ID
+*  Employer Name
+
+##  4. Department  
+### Class description
+* The Department that an employee works for
+* There are a variety of Departments that are under Harvard University.
+### Attribute
+*  Department ID
+*  Department Name
+
+##  5. Employee   
+### Class description
+* An individual who works regularly or temporarily under a contract of Harvard University. 
+* An individual who provides labor to the University. 
+* An individual get paid and benefits by Harvard University based on different positions. 
+### Attribute
+*  Working hours per week
+*  Position duration
+*  Title
+
+##  6. Contract    
+### Class description
+* A contract is a legally-binding agreement which recognizes and governs the rights and duties of the employees and 
+  Harvard University to the agreement.  
+* An agreement typically involves the exchange of goods, services, money or promises of any of those. 
+* A contract has a period which the employees are engaged to perform work from time to time
+### Attribute
+*  Period
+*  Form
+
+##  7. Policy    
+### Class description
+* The policy is a non-contractual and legal document designed to provide guidance to Harvard University employees. 
+* The policy communicate expectations of Staff and Temporary employees and support its compliance with laws and 
+  regulations.  
+* The policy specified the maximum working hours for student employees.
+### Attribute
+*  Maximum working hours
+*  Working position
+*  Type of employment
