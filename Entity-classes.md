@@ -1,4 +1,3 @@
-# Entity classes in Classifying Employment System
 ##  1. Employment Position
 
 ### Class description
