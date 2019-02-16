@@ -1,4 +1,5 @@
-# Relevant Entity Classes by Joy - to be edited 
+by Joy - to be edited 
+# Relevant Entity Classes 
 
 ## Employment Type 
 Description: A classification of employment one falls under, based on HR policy, like regular, temporary, intern, etc.
