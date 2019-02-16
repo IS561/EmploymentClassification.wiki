@@ -7,7 +7,7 @@ Attributes:
 * TypeID
 			
 ## Employment Position
-Description:  A specific job post with competency requirements, like an accountant post, professor post, admissions counselor post, etc.
+Description:  A specific job position with competency requirements, like an accountant position, professor position, admissions counselor position, etc.
 Attributes:
 * PositionID
 * PositionName
