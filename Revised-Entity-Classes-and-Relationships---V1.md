@@ -133,5 +133,5 @@ Domain:   Salary
 Codomain:  Employment Position
 Arity: 2
 Cardinality: many-to-1
-* Two people hold positions of the same name but may be paid different salaries
+* Two people hold positions of the same name but may be paid different salaries that are based on experience or education of the employee.
 			
