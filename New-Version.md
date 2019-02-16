@@ -60,3 +60,58 @@ Description: An individual who is taking classes and progressing towards a degre
 Description: An on job training program that must be fulfilled for successful completion of certain degrees. Attributes
 •	Program Name
 
+1.HOLDS
+
+•	Scope Note: Participation of an employee in an employment position
+•	Domain: Employee
+•	Codomain: Employment Position
+•	Arity:2
+•	Cardinality: 1-to-many
+
+2.DETERMINED BY
+
+Scope Note: Salary differs based on the employment position Domain: Salary Codomain: Employment Position Arity: 2 Cardinality: many-to-1
+•	Two people hold positions of the same name but may be paid different salaries that are based on experience or education of the employee.
+
+3.WORKS FOR
+
+•	Scope Note: to determine concurrent employment.
+•	Domain: Employee
+•	Codomain: Department
+•	Arity: 2
+•	Cardinality: many to many
+
+4.HAS
+
+Scope Note: An employee has a type of employment at the university Domain: Employee Codomain: Employment Type Arity: 2 Cardinality: many-to-1
+•	Many employees can have one employment type
+•	One employee can also only have one employment type
+
+5. FILLED BY
+
+Scope Note: When an employment position has been assigned an appointment. Domain: Employment Position Codomain: Appointment Arity: 2 Cardinality: 1-to-many
+•	A instance of position can have many appointments over time
+•	An instance of appointment can only be made to one position
+
+6.IS REPLACING
+
+Scope Note: Whether an employee is replacing a regular employee on temporary leave. Domain: Employee Codomain: Employee Arity: 2 Cardinality: 1-to-1
+•	One employee is temporarily replacing another employee
+
+7.EMPLOYED FOR IN PRIOR FISCAL YEAR
+
+Scope Note: Amount of time an employee is employed by the university in prior fiscal year Domain: Employee Codomain: Time Employed Arity: 2 Cardinality: many-to-1
+•	Many employees can be employed for the same amount of time
+•	One employee can only be employed for one amount of time
+
+8.IS ALSO
+
+Scope Note: When an employee is also a student at the university Domain: Employee Codomain: Student Arity: 2 Cardinality: 1-to-1
+•	An employee can be a student
+•	A student can be an employee
+
+9.IS A PART OF
+
+Scope Note: Employee is a part of a program that would make him/her a co-op student. Domain: Employee Codomain: Cooperative Program Arity: 2 Cardinality: many-to-1
+•	Many employees can be part of a co-op program
+•	An employee can only belong to one co-op program
