@@ -1,9 +1,9 @@
 ##  1. Employment Position
 
 ### Class description
-* The Employment Position is based on a contract where the employment classification is specified and work is paid for. A relationship between two parties where one party is the employee and one is the employer.
-  and the other is the employee. 
+* The Employment Position is based on a contract where the employment classification is specified and work is paid for. A relationship between two parties where one party is the employer and the other is the employee. 
 * Employment position refers to the classification of the type of employment. 
+* For example, "Regular employee", or "Less than half time." 
 * In this case, we have 7 different employment types.
 
 ### Attribute
