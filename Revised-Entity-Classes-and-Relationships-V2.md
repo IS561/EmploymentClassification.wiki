@@ -7,7 +7,7 @@ Employment Position – Accountant or Manager or Professor etc
 4.	More to discuss with team.
 5.	Harvard is the only employer- Do we need the entity? – No we do not need this.. can be replaced by Department. – HIRES (relationship which might be affected) – or take dept as attribute of employer
 6.	Instead of working hours per week- Max allowed working hours makes sense in combination with title and position.
-7.	 Instead of 2 different relationship pays and earns- combine employee, employer and salary into one relationship “PAYS” and have an arity 3. 
+7.	 Instead of 2 different relationship pays and earns- combine employee, employer and salary into one relationship “PAYS” and have an arity 3.  - 1-to-many - 1 department pays many employees and many different salaries
 8.	Department hires Employee 
 9.	Cardinality – many to many – “HAS”. “ISSUED BY”- is not necessary
 10.	“EMPLOYS”- not necessary 
