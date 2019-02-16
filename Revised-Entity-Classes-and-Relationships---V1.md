@@ -1,9 +1,9 @@
-Relevant Entity Classes
+# Relevant Entity Classes
 
-	• Employment Type 
-		○ Description: A classification of employment one falls under, based on HR policy, like regular, temporary, intern, etc.
-		○ Attributes:
-			§ TypeID
+## Employment Type 
+Description: A classification of employment one falls under, based on HR policy, like regular, temporary, intern, etc.
+Attributes:
+* TypeID
 			
 	• Employment Position
 		○ Description:  A specific job post with competency requirements, like an accountant post, professor post, admissions counselor post, etc.
