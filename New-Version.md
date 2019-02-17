@@ -60,7 +60,7 @@ Description: An individual who is taking classes and progressing towards a degre
 Description: An on job training program that must be fulfilled for successful completion of certain degrees. Attributes
 •	Program Name
 
-REGULATE
+**REGULATE**
 
 Scope Note: Policy associated with an Employee helps determine employment type
 Domain: Policy
@@ -119,3 +119,9 @@ Scope Note: When an employee is also a student at the university Domain: Employe
 Scope Note: Employee is a part of a program that would make him/her a co-op student. Domain: Employee Codomain: Cooperative Program Arity: 2 Cardinality: many-to-1
 •	Many employees can be part of a co-op program
 •	An employee can only belong to one co-op program
+
+9. Impacts
+
+Scope Note: The duration of Appointment changed impacts employment type.  Domain: Appoitment Codomain: Employment Type Arity: 2 Cardinality: many-to-1
+* An appointment can belong to one employment type
+* An employment type can have many appointments 
