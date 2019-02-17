@@ -60,6 +60,14 @@ Description: An individual who is taking classes and progressing towards a degre
 Description: An on job training program that must be fulfilled for successful completion of certain degrees. Attributes
 •	Program Name
 
+REGULATE
+
+Scope Note: Policy associated with an Employee helps determine employment type
+Domain: Policy
+Codomain: employee
+Arity: 2
+Cardinality: 1-to-many
+
 1.HOLDS
 
 •	Scope Note: Participation of an employee in an employment position
