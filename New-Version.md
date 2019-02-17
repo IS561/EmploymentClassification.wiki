@@ -131,7 +131,7 @@ Scope Note: Amount of time an employee is employed by the university in prior fi
 * Many employees can be employed for the same amount of time
 * One employee can only be employed for one amount of time
 
-**8.IS ALSO**
+**8.Be ALSO**
 
 Scope Note: When an employee is also a student at the university. Domain: Employee. Codomain: Student. Arity: 2. Cardinality: 1-to-1
 
@@ -140,7 +140,7 @@ Scope Note: When an employee is also a student at the university. Domain: Employ
 
 **9.IS A PART OF**
 
-Scope Note: Employee is a part of a program that would make him/her a co-op student. Domain: Employee. Codomain: Cooperative Program. Arity: 2. Cardinality: many-to-1
+Scope Note: Student is a part of a program that would make him/her a co-op student. Domain: Student. Codomain: Cooperative Program. Arity: 2. Cardinality: many-to-1
 
 * Many employees can be part of a co-op program
 * An employee can only belong to one co-op program
