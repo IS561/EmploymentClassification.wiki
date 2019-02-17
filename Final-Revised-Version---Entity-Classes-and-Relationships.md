@@ -107,7 +107,7 @@ Attribute
 
 Scope Note: Policy associated with an Employee helps determine employment type. Domain: Policy. Codomain: employee. Arity: 2. Cardinality: 1-to-many
 
-**2.HOLDS**
+**2.Holds**
 
 Scope Note: Participation of an employee in an employment position. Domain: Employee. Codomain: Employment Position. Arity:2. Cardinality: many-to-many
 
@@ -116,27 +116,27 @@ Scope Note: Participation of an employee in an employment position. Domain: Empl
 
 Scope Note: to determine concurrent employment. Domain: Employee. Codomain: Department. Arity: 2. Cardinality: many to many
 
-**4.HAS**
+**4.Has**
 
 Scope Note: An employee has a type of employment at the university. Domain: Employee. Codomain: Employment Type. Arity: 2. Cardinality: many-to-1
 
 * Many employees can have one employment type
 * One employee can also only have one employment type
 
-**5. FILLED BY**
+**5. Filled by**
 
 Scope Note: When an employment position has been assigned an appointment. Domain: Employment Position. Codomain: Appointment. Arity: 2. Cardinality: 1-to-many
 
 * A instance of position can have many appointments over time
 * An instance of appointment can only be made to one position
 
-**6.IS REPLACING**
+**6.Is replacing**
 
 Scope Note: Whether an employee is replacing a regular employee on temporary leave. Domain: Employee. Codomain: Employee. Arity: 2. Cardinality: 1-to-1
 
 * One employee is temporarily replacing another employee
 
-**7.EMPLOYED FOR IN PRIOR FISCAL YEAR**
+**7.Employed for in prior fiscal year**
 
 Scope Note: Amount of time an employee is employed by the university in prior fiscal year. Domain: Employee. Codomain: Time Employed. Arity: 2. Cardinality: many-to-1
 
@@ -150,7 +150,7 @@ Scope Note: When an employee is also a student at the university. Domain: Employ
 * An employee can be a student
 * A student can be an employee
 
-**9.IS A PART OF**
+**9.Is a part of**
 
 Scope Note: Student is a part of a program that would make him/her a co-op student. Domain: Student. Codomain: Cooperative Program. Arity: 2. Cardinality: many-to-1
 
