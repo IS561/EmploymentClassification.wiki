@@ -1,3 +1,5 @@
+**Entity Classes**
+
 **1. Employment Position**
 
 Class description:
@@ -86,66 +88,66 @@ Attributes: Program Name
 
 **9. Policy**
 
-Scope Note: Policy associated with an Employee helps determine employment type
-Domain: Policy
-Codomain: employee
-Arity: 2
-Cardinality: 1-to-many
 
-1.HOLDS
+**Relationships**
 
-•	Scope Note: Participation of an employee in an employment position
-•	Domain: Employee
-•	Codomain: Employment Position
-•	Arity:2
-•	Cardinality: 1-to-many
+**1. Adheres to**
+
+Scope Note: Policy associated with an Employee helps determine employment type. Domain: Policy. Codomain: employee. Arity: 2. Cardinality: 1-to-many
+
+**2.HOLDS**
+
+Scope Note: Participation of an employee in an employment position. Domain: Employee. Codomain: Employment Position. Arity:2. Cardinality: 1-to-many
 
 
-2.WORKS FOR
+**3.Managed by**
 
-•	Scope Note: to determine concurrent employment.
-•	Domain: Employee
-•	Codomain: Department
-•	Arity: 2
-•	Cardinality: many to many
+Scope Note: to determine concurrent employment. Domain: Employee. Codomain: Department. Arity: 2. Cardinality: many to many
 
-3.HAS
+**4.HAS**
 
-Scope Note: An employee has a type of employment at the university Domain: Employee Codomain: Employment Type Arity: 2 Cardinality: many-to-1
-•	Many employees can have one employment type
-•	One employee can also only have one employment type
+Scope Note: An employee has a type of employment at the university. Domain: Employee. Codomain: Employment Type. Arity: 2. Cardinality: many-to-1
 
-4. FILLED BY
+* Many employees can have one employment type
+* One employee can also only have one employment type
 
-Scope Note: When an employment position has been assigned an appointment. Domain: Employment Position Codomain: Appointment Arity: 2 Cardinality: 1-to-many
-•	A instance of position can have many appointments over time
-•	An instance of appointment can only be made to one position
+**5. FILLED BY**
 
-5.IS REPLACING
+Scope Note: When an employment position has been assigned an appointment. Domain: Employment Position. Codomain: Appointment. Arity: 2. Cardinality: 1-to-many
 
-Scope Note: Whether an employee is replacing a regular employee on temporary leave. Domain: Employee Codomain: Employee Arity: 2 Cardinality: 1-to-1
-•	One employee is temporarily replacing another employee
+* A instance of position can have many appointments over time
+* An instance of appointment can only be made to one position
 
-6.EMPLOYED FOR IN PRIOR FISCAL YEAR
+**6.IS REPLACING**
 
-Scope Note: Amount of time an employee is employed by the university in prior fiscal year Domain: Employee Codomain: Time Employed Arity: 2 Cardinality: many-to-1
-•	Many employees can be employed for the same amount of time
-•	One employee can only be employed for one amount of time
+Scope Note: Whether an employee is replacing a regular employee on temporary leave. Domain: Employee. Codomain: Employee. Arity: 2. Cardinality: 1-to-1
 
-7.IS ALSO
+* One employee is temporarily replacing another employee
 
-Scope Note: When an employee is also a student at the university Domain: Employee Codomain: Student Arity: 2 Cardinality: 1-to-1
-•	An employee can be a student
-•	A student can be an employee
+**7.EMPLOYED FOR IN PRIOR FISCAL YEAR**
 
-8.IS A PART OF
+Scope Note: Amount of time an employee is employed by the university in prior fiscal year. Domain: Employee. Codomain: Time Employed. Arity: 2. Cardinality: many-to-1
 
-Scope Note: Employee is a part of a program that would make him/her a co-op student. Domain: Employee Codomain: Cooperative Program Arity: 2 Cardinality: many-to-1
-•	Many employees can be part of a co-op program
-•	An employee can only belong to one co-op program
+* Many employees can be employed for the same amount of time
+* One employee can only be employed for one amount of time
 
-9. Impacts
+**8.IS ALSO**
 
-Scope Note: The duration of Appointment changed impacts employment type.  Domain: Appoitment Codomain: Employment Type Arity: 2 Cardinality: many-to-1
+Scope Note: When an employee is also a student at the university. Domain: Employee. Codomain: Student. Arity: 2. Cardinality: 1-to-1
+
+* An employee can be a student
+* A student can be an employee
+
+**9.IS A PART OF**
+
+Scope Note: Employee is a part of a program that would make him/her a co-op student. Domain: Employee. Codomain: Cooperative Program. Arity: 2. Cardinality: many-to-1
+
+* Many employees can be part of a co-op program
+* An employee can only belong to one co-op program
+
+**10. Impacts**
+
+Scope Note: The duration of Appointment changed impacts employment type.  Domain: Appoitment. Codomain: Employment Type. Arity: 2. Cardinality: many-to-1
+
 * An appointment can belong to one employment type
 * An employment type can have many appointments 
