@@ -109,7 +109,7 @@ Scope Note: Policy associated with an Employee helps determine employment type. 
 
 **2.HOLDS**
 
-Scope Note: Participation of an employee in an employment position. Domain: Employee. Codomain: Employment Position. Arity:2. Cardinality: 1-to-many
+Scope Note: Participation of an employee in an employment position. Domain: Employee. Codomain: Employment Position. Arity:2. Cardinality: many-to-many
 
 
 **3.Managed by**
