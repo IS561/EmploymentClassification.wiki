@@ -86,8 +86,20 @@ An on job training program that must be fulfilled for successful completion of c
 
 Attributes: Program Name
 
-**9. Policy**
+**9. Policy**  
 
+Class description
+
+* The policy is a non-contractual and legal document designed to provide guidance to Harvard University employees. 
+* The policy communicate expectations of Staff and Temporary employees and support its compliance with laws and 
+  regulations.  
+* The policy specified the maximum working hours for student employees.
+
+Attribute
+
+*  Maximum working hours
+*  Working position
+*  Type of employment
 
 **Relationships**
 
