@@ -166,4 +166,4 @@ Scope Note: The duration of Appointment changed impacts employment type.  Domain
 
 **11. Determines**
 
-Scope Note:  Domain: Student. Codomain: Employment type. Arity:2. Cardinality: 1-to-many
+Scope Note: If a student is a Harvard student, then his/her employment type is student employment. Domain: Student. Codomain: Employment type. Arity:2. Cardinality: 1-to-many
