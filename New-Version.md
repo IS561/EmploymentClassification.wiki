@@ -1,4 +1,4 @@
-**Employment Position**
+**1. Employment Position**
 
 Class description:
 * A relationship between two parties. Usually based on a contract where work is paid for, where one party is the employer and the other is the employee.
@@ -9,7 +9,7 @@ Attribute
 * Employment Position ID
 * Employment Position Name
 
-**Appointment**
+**2. Appointment**
 
 Class description: 
 
@@ -23,7 +23,7 @@ Attributes:
 * TimeLength
 * TimeUnit (hours,months, years)
 
-**Employment Type**
+**3. Employment Type**
 
 Description: 
 
@@ -31,7 +31,7 @@ A classification of employment one falls under, based on HR policy, like regular
 
 Attributes: TypeID
 
-**Department**
+**4. Department**
 
 Class description
 
@@ -43,7 +43,7 @@ Attribute
 * Department ID
 * Department Name
 
-**Employee**
+**5. Employee**
 
 Class description
 
@@ -57,7 +57,7 @@ Attribute
 * Position duration
 * Title
 
-**Time Employed**
+**6. Time Employed**
 
 Description: 
 
@@ -68,7 +68,7 @@ Attributes
 * TimeLength
 * Unit (hours, months, years)
 
-**Student**
+**7. Student**
 
 Description: 
 
@@ -76,7 +76,7 @@ An individual who is taking classes and progressing towards a degree at the univ
 * Name
 * Age
 
-**Cooperative & Intern program**
+**8. Cooperative & Intern program**
 
 Description: 
 
@@ -84,7 +84,7 @@ An on job training program that must be fulfilled for successful completion of c
 
 Attributes: Program Name
 
-**REGULATE**
+**9. Policy**
 
 Scope Note: Policy associated with an Employee helps determine employment type
 Domain: Policy
