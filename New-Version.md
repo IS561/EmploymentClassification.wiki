@@ -164,6 +164,6 @@ Scope Note: The duration of Appointment changed impacts employment type.  Domain
 * An appointment can belong to one employment type
 * An employment type can have many appointments 
 
-11. Determines
+**11. Determines**
 
 Scope Note:  Domain: Student. Codomain: Employment type. Arity:2. Cardinality: 1-to-many
