@@ -3,15 +3,22 @@
 **1. Employment Position**
 
 Class description:
-* A relationship between two parties. Usually based on a contract where work is paid for, where one party is the employer and the other is the employee.
-* Employment position refers to the type of employment.
-* In this case, we have 7 different employment types.
+* A classification of employment one falls under, based on HR policy, like a regular, temporary, intern, etc. 
+
+Attribute
+* Employment Type ID
+* Employment Type Name
+
+**2. Employment Position **
+
+Class description: 
+* This relates to the position the employee holds like for eg. Manager, Professor, Accountant etc.
 
 Attribute
 * Employment Position ID
-* Employment Position Name
+* Employment Position Name 
 
-**2. Appointment**
+**3. Appointment**
 
 Class description: 
 
@@ -24,14 +31,6 @@ Attributes:
 * Salary
 * TimeLength
 * TimeUnit (hours,months, years)
-
-**3. Employment Type**
-
-Description: 
-
-A classification of employment one falls under, based on HR policy, like regular, temporary, intern, etc. 
-
-Attributes: TypeID
 
 **4. Department**
 
@@ -61,9 +60,9 @@ Attribute
 
 **6. Time Employed**
 
-Description: 
+Class description
 
-Amount of time an employee has been employed by the university in the prior fiscal year. For example, John has been employed by the university in 9 months out of the prior fiscal year. 
+* Amount of time an employee has been employed by the university in the prior fiscal year. For example, John has been employed by the university in 9 months out of the prior fiscal year. 
 
 Attributes
 
@@ -72,19 +71,24 @@ Attributes
 
 **7. Student**
 
-Description: 
+Class description
 
-An individual who is taking classes and progressing towards a degree at the university. Attributes
+* An individual who is taking classes and progressing towards a degree at the university. 
+
+Attributes
+
 * Name
 * Age
 
 **8. Cooperative & Intern program**
 
-Description: 
+Class description
 
-An on job training program that must be fulfilled for successful completion of certain degrees. 
+* An on job training program that must be fulfilled for successful completion of certain degrees. 
 
-Attributes: Program Name
+Attributes
+
+* Program Name
 
 **9. Policy**  
 
@@ -105,7 +109,11 @@ Attribute
 
 **1. Adheres to**
 
-Scope Note: Policy associated with an Employee helps determine employment type. Domain: Policy. Codomain: employee. Arity: 2. Cardinality: 1-to-many
+Scope Note: Policy associated with an Employee. 
+Domain: Employee. 
+Codomain: Policy. 
+Arity: 2. 
+Cardinality: many-to-1
 
 **2.Holds**
 
