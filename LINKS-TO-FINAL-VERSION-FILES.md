@@ -4,3 +4,5 @@
 - Schema level UML class diagram: https://github.com/IS561/EmploymentClassification/blob/master/Group%203%20-%20Employee%20Classification%20-%20UML.svg
 - Instance level SVG diagram: https://github.com/IS561/EmploymentClassification/blob/master/Group%203%20-%20RDF.svg
 - Wiki repository for teamwork: https://github.com/IS561/EmploymentClassification/wiki
+- Read-Me file: https://github.com/IS561/EmploymentClassification/blob/master/README.md
+- Previous Assignments: https://github.com/IS561/EmploymentClassification/tree/master/Group%203%20-%20Previous
