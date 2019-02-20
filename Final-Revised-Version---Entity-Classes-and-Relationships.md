@@ -215,4 +215,5 @@ Attribute
 * Codomain: Policy. 
 * Arity: 2. 
 * Cardinality: many-to-1
-* Remarks: Many employees adhere to one policy.
+* Remarks: 
+   - Many employees adhere to one policy.
