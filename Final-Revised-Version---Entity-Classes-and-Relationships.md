@@ -143,7 +143,7 @@ Scope Note: Amount of time an employee is employed by the university in prior fi
 * Many employees can be employed for the same amount of time
 * One employee can only be employed for one amount of time
 
-**8.Be also**
+**8.Is also**
 
 Scope Note: When an employee is also a student at the university. Domain: Employee. Codomain: Student. Arity: 2. Cardinality: 1-to-1
 
