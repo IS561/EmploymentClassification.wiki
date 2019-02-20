@@ -1,6 +1,6 @@
 **Entity Classes**
 
-**1. Employment Position**
+**1. Employment Type**
 
 Class description:
 * A classification of employment one falls under, based on HR policy, like a regular, temporary, intern, etc. 
@@ -9,7 +9,7 @@ Attribute
 * Employment Type ID
 * Employment Type Name
 
-**2. Employment Position **
+**2. Employment Position**
 
 Class description: 
 * This relates to the position the employee holds like for eg. Manager, Professor, Accountant etc.
@@ -110,9 +110,13 @@ Attribute
 **1. Adheres to**
 
 Scope Note: Policy associated with an Employee. 
+
 Domain: Employee. 
+
 Codomain: Policy. 
+
 Arity: 2. 
+
 Cardinality: many-to-1
 
 **2.Holds**
