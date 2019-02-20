@@ -1,4 +1,4 @@
-*Entity Classes*
+# Entity Classes
 
 **1. Employment Type**
 
@@ -106,7 +106,7 @@ Attribute
 *  Working position
 *  Type of employment
 
-*Relationships*
+## Relationships
 
 **1.Holds**
 
