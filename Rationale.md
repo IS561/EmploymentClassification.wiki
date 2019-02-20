@@ -1,3 +1,5 @@
+Copy from Sayantan's rationale. Please each of us add your thoughts like last time. 
+
 In RDF we are considering the process where a university student also becomes a university employee. Here we are considering 5 entity classes – Policy, Department, Student, Co-Op and Internship program, Employment type.
 
 When a student becomes a university employee, he must adhere to specific employee policy which belongs to entity class of Policy. A student as an instance comes under Student entity class.
