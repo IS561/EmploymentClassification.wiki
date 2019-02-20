@@ -1,6 +1,6 @@
 Please each of us add your thoughts like last time. 
 
-Sayantan's rationale. 
+Sayantan's rationale on creation of entity classes. 
 
 In RDF we are considering the process where a university student also becomes a university employee. Here we are considering 5 entity classes – Policy, Department, Student, Co-Op and Internship program, Employment type.
 
