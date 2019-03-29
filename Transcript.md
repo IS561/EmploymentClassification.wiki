@@ -1,0 +1,1 @@
+![rule 1](https://github.com/IS561/EmploymentClassification/blob/master/Assignment3/Images/Capture2.JPG)
