@@ -15,7 +15,6 @@ As per assignment instruction, we made changes on the UML outline based on our c
 
 As depicted in the above diagrams, Insurance doesn't cover UK-own vehicles for the driver, it is covered for the university. Risk Management doesn't verify the MVR release form, it verifies the MVR. Admin. does not approve MVR release form, admin. approves the business activity. 
 
+As we described in the beginning, we refined the model and the charts reciprocally amid the procedure. In this way, we didn't experience numerous issues that are explicitly identified with illustration outlines.
 
-
-
-
+Subsequent to completing this task, our team has picked up a more profound comprehension of this framework. We understood that we ought to alter the model so it can all the more likely fit the framework prerequisites. Most importantly, when completing this examination, we not just have encouraged our comprehension of the whole framework yet, in addition, have rehearsed our graph drawing aptitudes, which influence us to understand the significance of the job these charts plays in envisioning the framework all in all.
