@@ -1,1 +1,0 @@
-![rule2](![image](https://user-images.githubusercontent.com/43506396/55202822-09edc600-5197-11e9-87d5-907743bd8b20.png))
